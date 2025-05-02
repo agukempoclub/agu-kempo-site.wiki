@@ -26,8 +26,9 @@
 ## 公式サイト
 
 青山学院大学 体育会拳法部  
-※公式サイト：[https://agu-kempo-site.github.io/](https://agu-kempo-site.github.io/)  
+※公式サイト：[agukempoclub.github.io/agu-kempo-site/](https://agukempoclub.github.io/agu-kempo-site/)  
 （GitHub Pagesにて公開中）
+※公式Instagram：https://www.instagram.com/agu_kempo/
 
 ---
 
